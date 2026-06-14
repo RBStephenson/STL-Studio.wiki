@@ -9,10 +9,10 @@
 - [The scan seems stuck or slow](#the-scan-seems-stuck-or-slow)
 - [Scale or type tags are wrong/missing](#scale-or-type-tags-are-wrongmissing)
 - [NSFW images are showing / blurred](#nsfw-images-are-showing--blurred)
+- [macOS won't open the app](#macos-wont-open-the-app)
 - [Where is my data stored? Is it safe?](#where-is-my-data-stored-is-it-safe)
 - [How do I back up or move my library?](#how-do-i-back-up-or-move-my-library)
 - [A collection shows 0 models after I added some](#a-collection-shows-0-models-after-i-added-some)
-- [Docker: I changed a drive mount but nothing changed](#docker-i-changed-a-drive-mount-but-nothing-changed)
 
 ---
 
@@ -26,7 +26,7 @@ the quickest way — it re-reads just that creator's folder.
 If the creator is **brand new** and isn't listed on the Creators page yet, run a
 **full Scan Library** — that's what first discovers the folder and creates the
 creator entry. Once a creator appears in your list (even showing **0 models**), a
-per-creator **Rescan** can index it: the rescan resolves the folder by the
+per-creator **Rescan** can index it: the rescan now resolves the folder by the
 creator's name when it has no models yet, so it bootstraps cleanly.
 
 ## A model has the wrong thumbnail
@@ -49,12 +49,10 @@ there genuinely aren't any images there, it can't show one. Options:
 | Situation | Do this |
 |-----------|---------|
 | Added/updated models for **one creator** | **Rescan** that creator |
-| A creator is **listed but shows 0 models** | **Rescan** that creator (bootstraps by name) |
+| A creator is **listed but shows 0 models** | **Rescan** that creator (now bootstraps by name) |
 | Added a creator **not yet listed** anywhere | **Full** Scan Library |
 | Added models across **many creators** | **Full** Scan Library |
 | Want to refresh tags after an app update | Either — both refresh metadata |
-
-See [[Scanning and Folder Structure]] for how the two scan modes differ.
 
 ## A whole creator is missing or shows only one model
 
@@ -98,6 +96,11 @@ flagged NSFW are blurred. To change a specific model's flag, use the **NSFW**
 button on its card or detail header. You can also filter the Library by NSFW
 status.
 
+## macOS won't open the app
+
+The standalone macOS binary isn't notarized yet, so Gatekeeper blocks it on first
+launch. **Right-click the file → Open → Open.** You only need to do this once.
+
 ## Where is my data stored? Is it safe?
 
 Everything runs locally and your library never leaves your machine. The catalog
@@ -134,12 +137,3 @@ The model count on the Collections page is refreshed when the page loads. If you
 added models from a detail page and then navigated back, click away and return to
 the Collections page to see the updated counts. The counts are always accurate
 when you open a collection's detail view.
-
-## Docker: I changed a drive mount but nothing changed
-
-A running container does not pick up new mounts or env changes on its own. After
-editing `docker-compose.yml` or `.env`, recreate the container with
-`docker compose up -d`. And remember: merging code changes on GitHub does **not**
-update a running container — you must rebuild locally
-(`docker compose build && docker compose up -d`). Full mount details are on
-**[[Docker Drive Mounts]]**.

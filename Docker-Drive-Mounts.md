@@ -123,7 +123,7 @@ Add `/mnt/drive3`, `/mnt/drive4`, … the same way if you have more.
 > **Heads-up:** changing `docker-compose.yml` requires a `docker compose up -d`
 > to recreate the container — a running container does not pick up new mounts on
 > its own. (Merging code changes also requires a rebuild; see
-> [[Troubleshooting and FAQ]].)
+> [Troubleshooting](Troubleshooting-and-FAQ).)
 
 ---
 
@@ -131,5 +131,5 @@ Add `/mnt/drive3`, `/mnt/drive4`, … the same way if you have more.
 
 - **[Getting Started → Docker](Getting-Started#docker-advanced)** — the quick
   start for spinning everything up.
-- **[[Scanning and Folder Structure]]** — what the scanner expects to find under
-  each mounted root.
+- **[Scanning & Folder Structure](Scanning-and-Folder-Structure)** — what the scanner
+  expects to find under each mounted root.
