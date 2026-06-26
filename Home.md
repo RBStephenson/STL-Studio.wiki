@@ -1,4 +1,4 @@
-# STL Library — Documentation
+# STL Studio — Documentation
 
 
 A locally-hosted web app for cataloguing, browsing, and managing a large STL
@@ -16,7 +16,7 @@ model library — search, filter, tag, preview in 3D, and plan your prints.
 
 ## What it does, in one paragraph
 
-Point STL Library at the folder(s) where your STL files live (your external
+Point STL Studio at the folder(s) where your STL files live (your external
 drives, a NAS, wherever). It walks the folders, detects each model, pulls in
 preview images and any metadata it can find, and builds a searchable library.
 From there you can filter by creator, scale, type, or tag; mark favorites;
