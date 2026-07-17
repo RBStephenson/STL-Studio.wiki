@@ -25,4 +25,6 @@ From there you can filter by creator, scale, type, or tag; mark favorites;
 queue models to print; track what you've already printed; preview STLs in 3D;
 assemble multi-part builds; and group models into named **collections**.
 
-Everything runs **locally** — your library never leaves your machine.
+The catalog and model files stay on your machine. Optional AI and storefront
+integrations make network requests only when you configure and use them; see
+[AI & Integrations](Feature-Guide#ai--integrations).
