@@ -14,6 +14,7 @@ model library — search, filter, tag, preview in 3D, and plan your prints.
 | [Scanning & Folder Structure](Scanning-and-Folder-Structure) | How the scanner finds your models, the folder layout it expects, and automatic tagging |
 | [Troubleshooting & FAQ](Troubleshooting-and-FAQ) | Models not showing up, wrong thumbnails, rescan vs. full scan, and other common questions |
 | [Support and Compatibility Policy](Support-and-compatibility-policy) | Supported platforms, upgrades, backups, rollback limits, support channels, and diagnostic privacy |
+| [Clean-machine Release Acceptance](https://github.com/RBStephenson/STL-Inventory/blob/main/docs/release/clean-machine-acceptance.md) | Operator-ready Windows release checks for installation, scanning, persistence, backup/restore, update, diagnostics, and uninstall |
 | [Adverse Failure Qualification](https://github.com/RBStephenson/STL-Inventory/blob/main/docs/release/adverse-failure-qualification.md) | Repeatable release checks for interrupted updates, storage failures, locked databases, missing drives, and invalid settings |
 | [Dependency and License Audit](https://github.com/RBStephenson/STL-Inventory/blob/main/docs/release/dependency-license-audit-2026-07-16.md) | v1.0 dependency inventories, vulnerability results, license policy, unused-package decisions, and recurring audit gates |
 | [Release Supply-Chain Verification](https://github.com/RBStephenson/STL-Inventory/blob/main/docs/release/supply-chain-verification.md) | Verify release checksums, CycloneDX SBOMs, and GitHub artifact attestations |
